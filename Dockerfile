@@ -91,7 +91,7 @@ RUN mkdir /usr/local/src \
     --with-system-expat \
     --with-system-ffi \
     --enable-optimizations \
-    CPPFLAGS="-I/usr/include/openssl1.1" \
+    CPPFLAGS="-I/usr/include/openssl1.1 -std=gnu17" \
     LDFLAGS="-L/usr/lib/openssl1.1" \
  && make \
 # set thread stack size to 1MB so we don't segfault before we hit sys.getrecursionlimit()
